@@ -200,7 +200,7 @@ Possible future improvements include:
 | Information | Details |
 |---|---|
 | Chinese Name | 宋伊热 |
-| English Name | Song Yi Ran |
+| English Name | Bamlak tadese|
 | Major | Computer Science and Technology |
 | University | Xinyu University |
 | Project | Python Course Design |
