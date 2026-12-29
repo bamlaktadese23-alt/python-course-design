@@ -225,3 +225,23 @@ Python Course Design Project
 *Designed and developed for educational purposes.*
 
 </div>
+---
+
+# 🐷 Peppa Pig Drawing
+
+## Python Turtle Graphics
+
+This project uses Python Turtle Graphics to draw Peppa Pig.
+
+### Source Code
+
+[View Peppa Pig Python Code](draw-peppa-pig.py)
+
+### Drawing Result
+
+![Peppa Pig Drawing](Screenshot%202026-12-30%20at%2005.48.13.png)
+
+### How to Run
+
+```bash
+python3 draw-peppa-pig.py
