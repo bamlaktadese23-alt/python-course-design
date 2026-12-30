@@ -303,3 +303,65 @@ Name: Song Yi Ran
 Course: Python Programming
 
 School: Xinyu University
+---
+
+# Timer Design
+
+## Introduction
+
+This is another Python project. In this project, I used Python Turtle and the time module to make a digital clock. The clock shows the current hour, minute and second using different colors.
+
+## Screenshot
+
+![Timer Result](timer-result.png)
+
+## Tools I used
+
+- Python
+- Turtle
+- Time module
+- VS Code
+
+## What I did
+
+- Drew the numbers
+- Drew the digital clock
+- Added different colors
+- Displayed the current time
+- Made the clock update every second
+
+## Python knowledge I used
+
+- Functions
+- Variables
+- For loop
+- While loop
+- If and else statements
+- Lists
+- Time module
+- Coordinates
+- Colors
+
+## How to run the code
+
+Open the Python file in VS Code and run:
+
+```bash
+python3 timer.py
+```
+
+## My Python code
+
+[Click here to see my timer code](./timer.py)
+
+## What I learned
+
+From this project, I learned how to use Python Turtle to draw numbers and how to use the time module to display the current time. I also practiced using functions and loops.
+
+## Student information
+
+Name: Song Yi Ran
+
+Course: Python Programming
+
+School: Xinyu University
