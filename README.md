@@ -3,10 +3,6 @@
 
 ---
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
-![Type](https://img.shields.io/badge/Project-Student%20Management-green)
-![Level](https://img.shields.io/badge/Level-Beginner-orange)
-
 ## 📌 01. Project Overview
 
 The Student Management System is a simple, menu-driven application developed using Python.
@@ -246,84 +242,64 @@ This project uses Python Turtle Graphics to draw Peppa Pig.
 ```bash
 python3 draw-peppa-pig.py
 ---
+---
 
-# Peppa Pig Python Design
+# Peppa Pig Design
 
-![Python](https://img.shields.io/badge/Python-3-blue)
-![Turtle](https://img.shields.io/badge/Library-Turtle-green)
-![Project](https://img.shields.io/badge/Project-Python%20Design-pink)
+## Introduction
 
-## 📌 Project Introduction
+This is my second Python project. In this project, I used Python Turtle to draw Peppa Pig. I used different functions, shapes and colors to draw the different parts of the character.
 
-This project uses Python and the Turtle graphics library to draw the cartoon character Peppa Pig. It demonstrates how Python programming can be used to create colorful graphical designs using basic shapes, coordinates, colors and functions.
+## Screenshot
 
-## 🖼️ Project Preview
+![Peppa Pig](Screenshot%202026-12-30%20at%2005.48.13.png)
 
-![Peppa Pig Design](Screenshot%202026-12-30%20at%2005.48.13.png)
+## Tools I used
 
-## ✨ Main Features
-
-| Feature | Description |
-|---|---|
-| Head | Draws Peppa Pig's head |
-| Ears | Draws the two ears |
-| Eyes | Creates the eyes |
-| Nose | Draws the nose and nostrils |
-| Mouth | Creates a smiling mouth |
-| Cheek | Adds a pink cheek |
-| Body | Draws the red dress |
-| Hands | Draws both hands |
-| Feet | Draws the legs and shoes |
-| Tail | Creates the tail |
-| Colors | Uses different colors for each part |
-
-## 🛠️ Technologies Used
-
-- Python 3
-- Turtle graphics library
+- Python
+- Turtle
 - VS Code
-- GitHub
 
-## 📚 Python Concepts Used
+## What I did
+
+- Drew the head
+- Drew the ears
+- Drew the eyes
+- Drew the nose
+- Drew the mouth
+- Drew the body
+- Drew the hands and feet
+- Drew the tail
+- Added different colors
+
+## Python knowledge I used
 
 - Functions
 - Variables
-- Coordinates
 - Loops
-- Conditional statements
-- RGB colors
-- Function calls
-- Modular programming
+- Coordinates
+- Colors
 
-## ▶️ How to Run
+## How to run the code
 
-1. Download the Python file.
-2. Open it in VS Code.
-3. Make sure Python is installed.
-4. Run the following command:
+Open the Python file in VS Code and run it using:
 
 ```bash
 python3 draw-peppa-pig.py
 ```
 
-## 📂 Project File
+## My Python code
 
-[Click here to view the complete Python code](draw-peppa-pig.py)
+[Click here to see my Peppa Pig code](./draw-peppa-pig.py)
 
-## 🎯 Learning Objectives
+## What I learned
 
-- Understand Python Turtle graphics.
-- Learn how to draw shapes using coordinates.
-- Practice using functions.
-- Understand how to organize Python code.
-- Create graphical designs using programming.
+From this project, I learned how to use Python Turtle to draw pictures and how to use functions to organize my code.
 
-## 👩‍💻 Author
+## Student information
 
-- **Name:** Song Yi Ran
-- **Course:** Python Programming
-- **University:** Xinyu University
+Name: Song Yi Ran
 
-## 📝 Conclusion
+Course: Python Programming
 
-This project demonstrates how Python can be used not only for calculations and data processing but also for creative graphical design. It combines programming knowledge with creativity to produce a colorful cartoon character.
+School: Xinyu University
